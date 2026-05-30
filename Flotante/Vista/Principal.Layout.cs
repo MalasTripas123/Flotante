@@ -168,9 +168,12 @@ namespace Flotante
                     }
                 }
 
+                btn_cerrar.Left = MARGEN_LAYOUT;
+                btn_cerrar.Top = ClientSize.Height - btn_cerrar.Height - MARGEN_LAYOUT;
+
                 gb_anadir.Left = MARGEN_LAYOUT;
                 gb_anadir.Width = anchoContenido;
-                gb_anadir.Top = ClientSize.Height - gb_anadir.Height - MARGEN_LAYOUT;
+                gb_anadir.Top = btn_cerrar.Top - gb_anadir.Height - 6;
                 AjustarGrupoAgregarCopiable();
 
                 dgv_copiables.Left = MARGEN_LAYOUT;
